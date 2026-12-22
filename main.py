@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Needs improvement: waters me with leftover ice cubes, moved me behind "
+    "Needs improvement: waters me with leftover ice cubes, exiled me behind "
     "the curtain for 'focus time,' and called my three yellow leaves a Q3 "
-    "rebrand — recommend a PIP, ideally with water."
+    "rebrand — recommend a PIP, ideally with actual water."
 )
 
 
